@@ -1,0 +1,32 @@
+export const all_routes = {
+ // Admin
+
+adminDashboard: "/admin-dashboard",
+adminAppointmentList: "/appointment-list",
+adminspecialities: "/specialities",
+adminDoctorList: "/doctor-list",
+adminPatientList: "/patient-list",
+adminReviews: "/reviews",
+adminTransactionsList: "/transactions-list",
+adminSettings: "/settings",
+adminInvoicerepot: "/invoicerepot",
+adminInvoice: "/invoice",
+adminProfile: "/profile",
+
+adminLogin: "/login",
+adminRegister: "/register",
+adminForgotPassword: "/forgotpassword",
+adminLockscreen: "/lockscreen",
+adminError404: "/404",
+adminError500: "/500",
+adminBlankPage: "/blank-page",
+adminComponents: "/components",
+adminBasicInput: "/basic-input",
+adminFormInputGroup: "/form-input-group",
+adminFormHorizontal: "/form-horizontal",
+adminFormVertical: "/form-vertical",
+adminFormMask: "/form-mask",
+adminFormValidation: "/form-validation",
+adminTablesBasic: "/tables-basic",
+adminDataTables: "/data-tables",
+};

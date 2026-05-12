@@ -1,0 +1,340 @@
+import DoctorSidebar from "@/components/custom-sidebar/doctorSidebar";
+import ImageWithBasePath from "@/components/image-with-base-path";
+import { all_routes } from "@/routes/all_routes";
+import { Link } from "react-router";
+import DoctorSettingsTab from "./doctorSettingsTab";
+
+const DoctorClinicsSettings = () => {
+  return (
+    <>
+      {/* Breadcrumb */}
+      <div className="breadcrumb-bar">
+        <div className="container">
+          <div className="row align-items-center inner-banner">
+            <div className="col-md-12 col-12 text-center">
+              <nav aria-label="breadcrumb" className="page-breadcrumb">
+                <ol className="breadcrumb">
+                  <li className="breadcrumb-item">
+                    <Link to={all_routes.home}>
+                      <i className="isax isax-home-15" />
+                    </Link>
+                  </li>
+                  <li className="breadcrumb-item" aria-current="page">
+                    Doctor
+                  </li>
+                  <li className="breadcrumb-item active">Doctor Profile</li>
+                </ol>
+                <h2 className="breadcrumb-title">Doctor Profile</h2>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div className="breadcrumb-bg">
+          <ImageWithBasePath
+            src="assets/img/bg/breadcrumb-bg-01.png"
+            alt="img"
+            className="breadcrumb-bg-01"
+          />
+          <ImageWithBasePath
+            src="assets/img/bg/breadcrumb-bg-02.png"
+            alt="img"
+            className="breadcrumb-bg-02"
+          />
+          <ImageWithBasePath
+            src="assets/img/bg/breadcrumb-icon.png"
+            alt="img"
+            className="breadcrumb-bg-03"
+          />
+          <ImageWithBasePath
+            src="assets/img/bg/breadcrumb-icon.png"
+            alt="img"
+            className="breadcrumb-bg-04"
+          />
+        </div>
+      </div>
+      {/* /Breadcrumb */}
+      {/* Page Content */}
+      <div className="content doctor-content">
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-4 col-xl-3 theiaStickySidebar">
+              {/* Profile Sidebar */}
+              <DoctorSidebar />
+              {/* /Profile Sidebar */}
+            </div>
+            <div className="col-lg-8 col-xl-9">
+              {/* Profile Settings */}
+              <div className="dashboard-header">
+                <h3>Profile Settings</h3>
+              </div>
+              {/* Settings List */}
+              <DoctorSettingsTab />
+              {/* /Settings List */}
+              <div className="dashboard-header border-0 mb-0">
+                <h3>Clinics</h3>
+                <ul>
+                  <li>
+                    <Link
+                      to="#"
+                      className="btn btn-primary prime-btn add-clinics"
+                    >
+                      Add New Clinic
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+              <form>
+                <div className="accordions clinic-infos" id="list-accord">
+                  {/* Clinic Item */}
+                  <div className="user-accordion-item">
+                    <Link
+                      to="#"
+                      className="accordion-wrap"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#clinic1"
+                    >
+                      Clinic<span>Delete</span>
+                    </Link>
+                    <div
+                      className="accordion-collapse collapse show"
+                      id="clinic1"
+                      data-bs-parent="#list-accord"
+                    >
+                      <div className="content-collapse">
+                        <div className="add-service-info">
+                          <div className="add-info">
+                            <div className="row align-items-center">
+                              <div className="col-md-12">
+                                <div className="form-wrap mb-2">
+                                  <div className="change-avatar img-upload">
+                                    <div className="profile-img">
+                                      <i className="fa-solid fa-file-image" />
+                                    </div>
+                                    <div className="upload-img">
+                                      <h5>Logo</h5>
+                                      <div className="imgs-load d-flex align-items-center">
+                                        <div className="change-photo">
+                                          Upload New
+                                          <input
+                                            type="file"
+                                            className="upload"
+                                          />
+                                        </div>
+                                        <Link to="#" className="upload-remove">
+                                          Remove
+                                        </Link>
+                                      </div>
+                                      <p className="form-text">
+                                        Your Image should Below 4 MB, Accepted
+                                        format jpg,png,svg
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div className="col-md-12">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Clinic Name
+                                  </label>
+                                  <input type="text" className="form-control" />
+                                </div>
+                              </div>
+                              <div className="col-md-6">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Location
+                                  </label>
+                                  <input type="text" className="form-control" />
+                                </div>
+                              </div>
+                              <div className="col-md-6">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Address
+                                  </label>
+                                  <input type="text" className="form-control" />
+                                </div>
+                              </div>
+                              <div className="col-md-12">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Gallery
+                                  </label>
+                                  <div className="drop-file">
+                                    <p>Drop files or Click to upload</p>
+                                    <input type="file" />
+                                  </div>
+                                  <div className="view-imgs">
+                                    <div className="view-img">
+                                      <ImageWithBasePath
+                                        src="assets/img/doctors-dashboard/clinic-02.jpg"
+                                        alt="img"
+                                      />
+                                      <Link to="#">
+                                        Remove
+                                      </Link>
+                                    </div>
+                                    <div className="view-img">
+                                      <ImageWithBasePath
+                                        src="assets/img/doctors-dashboard/clinic-01.jpg"
+                                        alt="img"
+                                      />
+                                      <Link to="#">
+                                        Remove
+                                      </Link>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="text-end">
+                            <Link to="#" className="reset more-item">
+                              Reset
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  {/* /Clinic Item */}
+                  {/* Clinic Item */}
+                  <div className="user-accordion-item">
+                    <Link
+                      to="#"
+                      className="collapsed accordion-wrap"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#clinic2"
+                    >
+                      Adrian’s Dentistry<span>Delete</span>
+                    </Link>
+                    <div
+                      className="accordion-collapse collapse"
+                      id="clinic2"
+                      data-bs-parent="#list-accord"
+                    >
+                      <div className="content-collapse">
+                        <div className="add-service-info">
+                          <div className="add-info">
+                            <div className="row align-items-center">
+                              <div className="col-md-12">
+                                <div className="form-wrap mb-2">
+                                  <div className="change-avatar img-upload">
+                                    <div className="profile-img">
+                                      <i className="fa-solid fa-file-image" />
+                                    </div>
+                                    <div className="upload-img">
+                                      <h5>Logo</h5>
+                                      <div className="imgs-load d-flex align-items-center">
+                                        <div className="change-photo">
+                                          Upload New
+                                          <input
+                                            type="file"
+                                            className="upload"
+                                          />
+                                        </div>
+                                        <Link to="#" className="upload-remove">
+                                          Remove
+                                        </Link>
+                                      </div>
+                                      <p className="form-text">
+                                        Your Image should Below 4 MB, Accepted
+                                        format jpg,png,svg
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div className="col-md-12">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Clinic Name
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="form-control"
+                                    defaultValue="Adrian’s Dentistry"
+                                  />
+                                </div>
+                              </div>
+                              <div className="col-md-6">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Location
+                                  </label>
+                                  <input type="text" className="form-control" />
+                                </div>
+                              </div>
+                              <div className="col-md-6">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Addrerss
+                                  </label>
+                                  <input type="text" className="form-control" />
+                                </div>
+                              </div>
+                              <div className="col-md-12">
+                                <div className="form-wrap">
+                                  <label className="col-form-label">
+                                    Gallery
+                                  </label>
+                                  <div className="drop-file">
+                                    <p>Drop files or Click to upload</p>
+                                    <input type="file" />
+                                  </div>
+                                  <div className="view-imgs">
+                                    <div className="view-img">
+                                      <ImageWithBasePath
+                                        src="assets/img/doctors-dashboard/clinic-02.jpg"
+                                        alt="img"
+                                      />
+                                      <Link to="#">
+                                        Remove
+                                      </Link>
+                                    </div>
+                                    <div className="view-img">
+                                      <ImageWithBasePath
+                                        src="assets/img/doctors-dashboard/clinic-01.jpg"
+                                        alt="img"
+                                      />
+                                      <Link to="#">
+                                        Remove
+                                      </Link>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="text-end">
+                            <Link to="#" className="reset more-item">
+                              Reset
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  {/* /Clinic Item */}
+                </div>
+                <div className="modal-btn text-end">
+                  <Link to="#" className="btn btn-gray">
+                    Cancel
+                  </Link>
+                  <button type="submit" className="btn btn-primary prime-btn">
+                    Save Changes
+                  </button>
+                </div>
+              </form>
+              {/* /Profile Settings */}
+            </div>
+          </div>
+        </div>
+      </div>
+      {/* /Page Content */}
+    </>
+  );
+};
+
+export default DoctorClinicsSettings;

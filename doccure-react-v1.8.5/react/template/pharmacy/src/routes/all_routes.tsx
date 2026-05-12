@@ -1,0 +1,33 @@
+export const all_routes = {
+  
+// Pharmacy Admin
+
+pharmacyAdminDashboard: "/pharmacyadmin",
+pharmacyAdminProducts: "/pharmacyadmin/products",
+pharmacyAdminAddProducts: "/pharmacyadmin/add-product",
+pharmacyAdminEditProducts: "/pharmacyadmin/edit-product",
+pharmacyAdminOutstock: "/pharmacyadmin/outstock",
+pharmacyAdminExpired: "/pharmacyadmin/expired",
+pharmacyAdminCategories: "/pharmacyadmin/categories",
+pharmacyAdminpurchase: "/pharmacyadmin/purchase",
+pharmacyAdminAddPurchase: "/pharmacyadmin/add-purchase",
+pharmacyAdminEditPurchase: "/pharmacyadmin/edit-purchase",
+pharmacyAdminOrder: "/pharmacyadmin/order",
+pharmacyAdminSales: "/pharmacyadmin/sales",
+pharmacyAdminSupplier: "/pharmacyadmin/supplier",
+pharmacyAdminAddSupplier: "/pharmacyadmin/add-supplier",
+pharmacyAdminEditSupplier: "/pharmacyadmin/edit-supplier",
+pharmacyAdminTransactionsList: "/pharmacyadmin/transactions-list",
+pharmacyAdminInvoiceReport: "/pharmacyadmin/invoice-report",
+pharmacyAdminReportInvoice: "/pharmacyadmin/ReportInvoice",
+pharmacyAdminProfile: "/pharmacyadmin/profile",
+pharmacyAdminSettings: "/pharmacyadmin/settings",
+pharmacyIndex: "/Pharmacy/Pharmacy-index",
+pharmacyDetails: "/Pharmacy/pharmacy-details",
+pharmacyRegister: "/Pharmacy/pharmacy-register",
+pharmacyRegisterstep1: "/Pharmacy/pharmacy-registerstep-1",
+pharmacyRegisterstep2: "/Pharmacy/pharmacy-registerstep-2",
+pharmacyRegisterstep3: "/Pharmacy/pharmacy-registerstep-3",
+pharmacyLogin: "/Pharmacy/login",
+pharmacyForgotpassword: "/Pharmacy/forgotpassword",
+};
